@@ -55,7 +55,7 @@ const projects = [
     description: "A smart power management app that helps users reduce energy consumption and save money.",
     stack: ["Python", "Django", "React", "Material UI"],
     github:"https://github.com/Srinivas0087/PowerSaver",
-    live: "", // add a deployed URL or a demo video link; the button stays disabled until set
+    live: "https://power-saver-eight.vercel.app/", // add a deployed URL or a demo video link; the button stays disabled until set
   },
 ];
 
